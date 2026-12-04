@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/personalwebsite/static/css/main.e700e8c7.css",
-    "main.js": "/personalwebsite/static/js/main.c4d3de90.js",
-    "static/js/453.a5b25d5b.chunk.js": "/personalwebsite/static/js/453.a5b25d5b.chunk.js",
-    "index.html": "/personalwebsite/index.html",
-    "main.e700e8c7.css.map": "/personalwebsite/static/css/main.e700e8c7.css.map",
-    "main.c4d3de90.js.map": "/personalwebsite/static/js/main.c4d3de90.js.map",
-    "453.a5b25d5b.chunk.js.map": "/personalwebsite/static/js/453.a5b25d5b.chunk.js.map"
+    "main.css": "/personalwebsite/static/css/main.8c4c2848.css",
+    "main.js": "/personalwebsite/static/js/main.e770bf94.js",
+    "static/js/206.cc55449c.chunk.js": "/personalwebsite/static/js/206.cc55449c.chunk.js",
+    "static/media/poppins-700.ttf": "/personalwebsite/static/media/poppins-700.300a4da54f1e6258b6f7.ttf",
+    "index.html": "/personalwebsite/index.html"
   },
   "entrypoints": [
-    "static/css/main.e700e8c7.css",
-    "static/js/main.c4d3de90.js"
+    "static/css/main.8c4c2848.css",
+    "static/js/main.e770bf94.js"
   ]
 }
